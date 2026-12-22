@@ -1,3 +1,3 @@
 # singlepageapp
 about git
-This is my frst git hub commit
+This is my frst git hub commit.
